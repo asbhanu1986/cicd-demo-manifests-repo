@@ -1,10 +1,10 @@
-apiVersion: v1
+apiVersion: v23
 kind: Pod
 metadata:
   name: todo-app
 spec:
   containers:
   - name: todo-app
-    image: asbhanu1986/cicd-e2e:v21
+    image: asbhanu1986/cicd-e2e:v23
     ports:
     - containerPort: 8000

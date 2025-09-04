@@ -1,4 +1,4 @@
-apiVersion: apps/v1
+apiVersion: apps/v23
 kind: Deployment
 metadata:
   name: todo-app
@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: todo
-        image: asbhanu1986/cicd-e2e:v21
+        image: asbhanu1986/cicd-e2e:v23
         ports:
         - containerPort: 8000
